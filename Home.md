@@ -1,14 +1,5 @@
-Welcome to the EMS-Project wiki!
+Welcome to EMS_PROJECT
 
-#1
+[#2](https://github.com/ritusingh16/EMS-Project/issues/2)
 
-#2
-
-@1
-
-@2
-
-+1
-
-+2
 
